@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>اتصل بنا | بروجكت ون</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial;
+      color: #000;
+      background: #000;
+    }
+
+    iframe {
+      width: 100%;
+      border: none;
+      display: block;
+    }
+
+    /* ===== Header & Footer فوق الفيديو ===== */
+    .header-frame,
+    .footer-frame {
+      position: relative;
+      z-index: 10;
+    }
+
+    /* ===== Video Background ===== */
+    .contact-hero {
+      position: relative;
+      min-height: 100vh;
+      overflow: hidden;
+      background: #000;
+      padding-top: 90px; /* مساحة للهيدر */
+    }
+
+    .contact-hero video {
+      position: absolute;        /* ✔️ تم التعديل */
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+
+    .contact-hero::after {
+      content: "";
+      position: absolute;        /* ✔️ تم التعديل */
+      inset: 0;
+      background: rgba(0,0,0,0.65);
+      z-index: 1;
+    }
+
+    /* ===== Contact Box ===== */
+    .contact-page {
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+      margin: 80px auto;
+      background: #ffffff;
+      padding: 50px;
+      border: 1px solid #e5e5e5;
+    }
+
+    .contact-page h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .contact-page p {
+      color: #666;
+      margin-bottom: 40px;
+    }
+
+    .form-group {
+      margin-bottom: 25px;
+    }
+
+    label {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      font-family: Tahoma, Arial;
+    }
+
+    textarea {
+      height: 140px;
+      resize: vertical;
+    }
+
+    button {
+      background: #000;
+      color: #fff;
+      border: none;
+      padding: 14px 30px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.85;
+    }
+
+    .contact-info {
+      margin-top: 50px;
+      border-top: 1px solid #e5e5e5;
+      padding-top: 30px;
+      color: #555;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    /* ===== Mobile ===== */
+    @media (max-width: 768px) {
+      .contact-page {
+        margin: 40px 20px;
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<iframe src="header.html" height="90" scrolling="no" class="header-frame"></iframe>
+
+<section class="contact-hero">
+
+  <!-- Video Background -->
+  <video autoplay muted loop playsinline>
+    <source src="media/felm.mp4" type="video/mp4">
+    المتصفح لا يدعم تشغيل الفيديو
+  </video>
+
+  <!-- Contact Content -->
+  <div class="contact-page">
+    <h1>اتصل بنا</h1>
+    <p>
+      نسعد بتواصلك معنا، سواء كان لديك استفسار، شكوى،
+      اقتراح تطوير، أو رغبة في الشراكة.
+    </p>
+
+    <form>
+      <div class="form-group">
+        <label>الاسم الكامل</label>
+        <input type="text" placeholder="اكتب اسمك">
+      </div>
+
+      <div class="form-group">
+        <label>البريد الإلكتروني</label>
+        <input type="email" placeholder="example@email.com">
+      </div>
+
+      <div class="form-group">
+        <label>نوع الطلب</label>
+        <select>
+          <option>استفسار عام</option>
+          <option>شكوى</option>
+          <option>اقتراح</option>
+          <option>طلب شراكة</option>
+          <option>تواصل مصنع</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>الرسالة</label>
+        <textarea placeholder="اكتب رسالتك هنا"></textarea>
+      </div>
+
+      <button type="submit">إرسال</button>
+    </form>
+
+    <div class="contact-info">
+      <strong>بروجكت ون</strong><br>
+      منصة رقمية لدعم منتجات المصانع السعودية<br>
+      البريد الإلكتروني: info@projectone.sa<br>
+      ساعات العمل: من الأحد إلى الخميس — 9 ص إلى 5 م
+    </div>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<iframe src="footer.html" height="420" scrolling="no" class="footer-frame"></iframe>
+
+</body>
+</html>

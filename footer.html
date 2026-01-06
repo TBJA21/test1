@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Footer - بروجكت ون</title>
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: Tahoma, Arial;
+      background: transparent;
+    }
+
+    footer {
+      background: #0f0f0f;
+      color: #cccccc;
+      padding: 40px 0 20px;
+    }
+
+    .footer-container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 40px;
+    }
+
+    .footer-section h4 {
+      color: #ffffff;
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+
+    .footer-section p,
+    .footer-section ul li a {
+      font-size: 14px;
+      line-height: 1.8;
+      color: #aaaaaa;
+      text-decoration: none;
+    }
+
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-section ul li {
+      margin-bottom: 10px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #222;
+      margin-top: 30px;
+      padding-top: 15px;
+      text-align: center;
+      font-size: 13px;
+      color: #888;
+    }
+
+    .footer-bottom span {
+      color: #ffffff;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<footer>
+  <div class="footer-container">
+
+    <div class="footer-section">
+      <h4>عن بروجكت ون</h4>
+      <p>
+        منصة رقمية متخصصة في عرض وبيع منتجات المصانع السعودية،
+        تهدف إلى تمكين المصنّعين ودعم المحتوى المحلي.
+      </p>
+    </div>
+
+    <div class="footer-section">
+      <h4>التواصل</h4>
+      <ul>
+        <li><a href="#">تواصل معنا</a></li>
+        <li><a href="#">الدعم الفني</a></li>
+        <li><a href="#">الأسئلة الشائعة</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>الشكاوى والاقتراحات</h4>
+      <ul>
+        <li><a href="#">تقديم شكوى</a></li>
+        <li><a href="#">اقتراح تطوير</a></li>
+        <li><a href="#">بلاغ عن منتج</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>التوظيف</h4>
+      <ul>
+        <li><a href="#">الوظائف المتاحة</a></li>
+        <li><a href="#">التدريب والتعاون</a></li>
+        <li><a href="#">إرسال السيرة الذاتية</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 جميع الحقوق محفوظة — <span>بروجكت ون</span>
+  </div>
+</footer>
+
+<script>
+  window.onload = () => {
+    const height = document.body.scrollHeight;
+    parent.postMessage({ footerHeight: height }, "*");
+  };
+</script>
+
+</body>
+</html>
